@@ -14,3 +14,9 @@ Topics may include:
 - Random mathematical ideas
 
 Every project begins with curiosity.
+
+## Current Experiments
+
+- Learning Git and GitHub
+- Monte Carlo methods
+- Python for mathematics
